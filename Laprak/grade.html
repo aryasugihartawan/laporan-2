@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculate Value Page</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <nav>
+            <a href="index.html">Biodata Page </a>
+            <a href="grade.html" class="active">Grade Page</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Calculate Course Grade</h1>
+
+        <form id="grade-form">
+            <label for="matkul">Select Course:</label>
+            <select id="matkul" required>
+                <option value="" disabled selected>Select one</option>
+                <option value="Pemrograman Web">Web Programming</option>
+                <option value="Struktur Data">Data Structures</option>
+                <option value="Algoritma">Algorithms</option>
+            </select>
+            
+            <hr>
+            
+            <h3>Input Scores (Scale 0-100)</h3>
+
+            <label for="nilai-tugas">Assignments (20%):</label>
+            <input type="number" id="nilai-tugas" min="0" max="100" required><br><br>
+
+            <label for="nilai-kuis">Quizzes (15%):</label>
+            <input type="number" id="nilai-kuis" min="0" max="100" required><br><br>
+
+            <label for="nilai-uts">Midterm Exam (25%):</label>
+            <input type="number" id="nilai-uts" min="0" max="100" required><br><br>
+            
+            <label for="nilai-uas">Final Exam (35%):</label>
+            <input type="number" id="nilai-uas" min="0" max="100" required><br><br>
+            
+            <label for="nilai-absensi">Attendance (5%):</label>
+            <input type="number" id="nilai-absensi" min="0" max="100" required><br><br>
+
+            <button type="submit">Calculate Final Grade</button>
+        </form>
+
+        <hr>
+
+        <h2>Calculation Results</h2>
+        <div id="hasil-perhitungan" style="padding: 10px; border: 1px solid #ccc; background-color: #f9f9f9;">
+            <p>Course: <strong id="hasil-matkul">-</strong></p>
+            <p>Final Score: <strong id="hasil-nilai-akhir">-</strong></p>
+            <p>Grade: <strong id="hasil-grade">-</strong></p>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Made by: 202431108  |  I Nyoman Arya Mas Sugiarthawan</p>
+        </footer>
+
+</body>
+</html>

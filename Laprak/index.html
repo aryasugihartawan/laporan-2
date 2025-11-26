@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Page</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <nav>
+            <a href="index.html" class="active">Biodata Page</a>
+            <a href="grade.html">Grade Page</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Biodata Profile</h1>
+        <div class="profile-section">
+            <img id="profile-photo" src="c:\Users\aryas\Downloads\MIPA 6-19.jpg" alt="Profile Photo" class="profile-img">
+            <div id="biodata-display">
+                <p><strong>Full name:</strong> <span id="display-nama">I Nyoman Arya Mas Sugiarthawan</span></p>
+                <p><strong>NIM:</strong> <span id="display-nim">202431108</span></p>
+                <p><strong>Study Program:</strong> <span id="display-prodi">S1 Informatics Engineering</span></p>
+                <p><strong>Gender:</strong> <span id="display-jk">Male</span></p>
+            </div>
+        </div>
+
+        <hr>
+
+        <h2>Change Profile</h2>
+        <form id="profile-form">
+            <label for="input-nama">Full Name:</label>
+            <input type="text" id="input-nama" name="nama" required><br><br>
+
+            <label for="input-nim">NIM:</label>
+            <input type="text" id="input-nim" name="nim" required><br><br>
+
+            <label for="input-prodi">Study Program:</label>
+            <input type="text" id="input-prodi" name="prodi" required><br><br>
+
+            <label for="input-jk">Gender:</label>
+            <select id="input-jk" name="jenis_kelamin" required>
+                <option value="" disabled selected>Select Gender</option>
+                <option value="Laki-laki">Male</option>
+                <option value="Perempuan">Female</option>
+            </select><br><br>
+
+            <button type="submit">Change Profile</button>
+        </form>
+
+        <hr>
+
+        <h2>Additional Information</h2>
+        <div class="topic-section">
+            <div class="topic-item">
+                <h3>Hobbies</h3>
+                <p>Coding, sports, and gaming.</p>
+            </div>
+            <div class="topic-item">
+                <h3>Skills</h3>
+                <p>HTML5, CSS3, basic JavaScript, and *problem solving*.</p>
+            </div>
+            <div class="topic-item">
+                <h3>Ambitions</h3>
+                <p>To become a Succses Man.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Made by: 202431108  |  I Nyoman Arya Mas Sugiarthawan</p>
+        </footer>
+
+</body>
+</html>
